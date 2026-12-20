@@ -1,0 +1,132 @@
+<resources>
+    <string name="app_name">Soulmate AI</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Главная</string>
+    <string name="nav_saved">Сохранённые</string>
+    <string name="nav_create">Создать</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">Доброе утро</string>
+    <string name="greeting_afternoon">Добрый день</string>
+    <string name="greeting_evening">Добрый вечер</string>
+    <string name="greeting_night">Доброй ночи</string>
+    <string name="home_subtitle">Кто будет твоим собеседником сегодня?</string>
+
+    <!-- Home -->
+    <string name="section_continue_chat">Продолжить разговор</string>
+    <string name="section_my_characters">Мои персонажи</string>
+    <string name="home_empty_title">Твоя вселенная общения</string>
+    <string name="home_empty_description">Создай своего первого виртуального персонажа: настрой характер, биографию, манеру речи и загрузи портрет.</string>
+    <string name="home_empty_cta">Создать первого персонажа</string>
+    <string name="open_settings_cd">Открыть настройки</string>
+    <string name="character_avatar_cd">Портрет персонажа %1$s</string>
+    <string name="no_messages_yet">Начните первый диалог</string>
+    <string name="conversations_count">%1$d диалогов</string>
+    <string name="last_active_prefix">Последний разговор: %1$s</string>
+
+    <!-- Gemini API status -->
+    <string name="ai_demo_badge">Нет ключа</string>
+    <string name="ai_firebase_notice_short">Добавьте GEMINI_API_KEY в панель Secrets в AI Studio</string>
+    <string name="ai_firebase_notice_body">Режим заглушек отключён. Укажите свой ключ Gemini под именем GEMINI_API_KEY в панели Secrets в AI Studio и пересоберите приложение, чтобы активировать живой чат и генерацию портретов.</string>
+    <string name="ai_api_connected_body">Приложение подключено напрямую к Gemini API через защищённый параметр BuildConfig.GEMINI_API_KEY из панели Secrets.</string>
+
+    <!-- Create / Edit Character -->
+    <string name="create_character_title">Новый персонаж</string>
+    <string name="edit_character_title">Редактировать персонажа</string>
+    <string name="appearance_section_title">Внешность персонажа</string>
+    <string name="appearance_tab_photo">Загрузить фото</string>
+    <string name="appearance_tab_ai">Создать с ИИ</string>
+    <string name="pick_photo_button">Выбрать из галереи</string>
+    <string name="change_photo_button">Сменить фотографию</string>
+    <string name="generate_portrait_button">Сгенерировать портрет</string>
+    <string name="generating_portrait">Подготовка портрета…</string>
+    <string name="field_hair_color">Цвет волос</string>
+    <string name="field_hairstyle">Причёска</string>
+    <string name="field_eye_color">Цвет глаз</string>
+    <string name="field_approx_age">Примерный возраст</string>
+    <string name="field_clothing_style">Стиль одежды</string>
+    <string name="field_appearance_features">Особенности внешности</string>
+    <string name="field_name">Имя *</string>
+    <string name="field_age">Возраст</string>
+    <string name="field_gender">Пол</string>
+    <string name="field_traits">Характер</string>
+    <string name="field_temperament">Темперамент</string>
+    <string name="field_comm_style">Манера общения</string>
+    <string name="field_interests">Интересы</string>
+    <string name="field_hobbies">Увлечения</string>
+    <string name="field_bio">Биография</string>
+    <string name="field_relationship">Отношение к пользователю</string>
+    <string name="field_speech_style">Стиль речи</string>
+    <string name="field_quirks">Дополнительные особенности поведения</string>
+    <string name="field_freeform_desc">Опиши своего персонажа</string>
+    <string name="field_freeform_hint">Расскажи своими словами, как он мыслит, шутит, реагирует и что для него важно…</string>
+    <string name="action_create_character">Создать персонажа</string>
+    <string name="action_save_changes">Сохранить изменения</string>
+    <string name="action_delete_character">Удалить персонажа</string>
+    <string name="error_name_required">Пожалуйста, введите имя персонажа</string>
+    <string name="delete_character_confirm_title">Удалить персонажа?</string>
+    <string name="delete_character_confirm_body">Персонаж и все его сохранённые разговоры будут удалены с устройства.</string>
+    <string name="portrait_notice_firebase">Генерация портретов через Gemini требует подключения Firebase AI Logic. Сейчас можно загрузить фотографию из галереи.</string>
+
+    <!-- Chat -->
+    <string name="chat_input_hint">Напишите сообщение…</string>
+    <string name="chat_send_cd">Отправить сообщение</string>
+    <string name="chat_voice_cd">Голосовой ввод</string>
+    <string name="chat_back_cd">Назад</string>
+    <string name="chat_options_cd">Настройки разговора</string>
+    <string name="chat_typing">Печатает…</string>
+    <string name="chat_empty_hint">Поздоровайся с %1$s — история сохраняется автоматически.</string>
+    <string name="chat_new_dialog">Новый разговор</string>
+    <string name="chat_rename_dialog">Переименовать разговор</string>
+    <string name="chat_edit_character">Настроить персонажа</string>
+    <string name="chat_delete_dialog">Удалить разговор</string>
+    <string name="chat_retry">Повторить</string>
+    <string name="voice_not_supported">Голосовой ввод недоступен на этом устройстве</string>
+    <string name="default_dialog_title">Новый диалог</string>
+    <string name="demo_reply_label">Старый демо-ответ</string>
+
+    <!-- Saved -->
+    <string name="saved_title">Сохранённые</string>
+    <string name="saved_subtitle">Все ваши разговоры бережно хранятся на устройстве</string>
+    <string name="saved_search_hint">Поиск по имени или сообщению…</string>
+    <string name="saved_empty_title">Пока нет разговоров</string>
+    <string name="saved_empty_desc">Начните общение с любым персонажем на главной странице, и диалог появится здесь.</string>
+    <string name="saved_filter_all">Все</string>
+    <string name="dialog_rename_title">Переименовать разговор</string>
+    <string name="dialog_rename_hint">Название разговора</string>
+    <string name="dialog_delete_title">Удалить разговор?</string>
+    <string name="dialog_delete_body">Вся переписка в этом диалоге будет безвозвратно удалена.</string>
+    <string name="action_save">Сохранить</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_rename">Переименовать</string>
+    <string name="action_continue">Продолжить</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Настройки</string>
+    <string name="settings_theme_section">Оформление</string>
+    <string name="theme_system">Как в системе</string>
+    <string name="theme_light">Светлая</string>
+    <string name="theme_dark">Тёмная</string>
+    <string name="settings_api_section">Gemini API</string>
+    <string name="settings_api_status_title">Статус подключения</string>
+    <string name="settings_api_status_connected">Подключён (GEMINI_API_KEY)</string>
+    <string name="settings_api_status_missing">Не задан GEMINI_API_KEY в Secrets</string>
+    <string name="settings_generation_section">Генерация ответов</string>
+    <string name="settings_creativity">Креативность ответов</string>
+    <string name="settings_response_length">Длина ответов</string>
+    <string name="length_short">Кратко</string>
+    <string name="length_medium">Средне</string>
+    <string name="length_detailed">Подробно</string>
+    <string name="settings_streaming">Плавный вывод текста</string>
+    <string name="settings_data_section">Сохранённые данные</string>
+    <string name="settings_data_stats">Персонажи: %1$d • Диалоги: %2$d • Сообщения: %3$d</string>
+    <string name="settings_clear_chats">Очистить все переписки</string>
+    <string name="settings_reset_all">Удалить все данные</string>
+    <string name="settings_clear_chats_confirm">Все разговоры и сообщения будут удалены, но персонажи останутся.</string>
+    <string name="settings_reset_all_confirm">Будут удалены все персонажи, фотографии и переписки.</string>
+    <string name="settings_about_section">О приложении</string>
+    <string name="settings_version">Версия 1.0 • Soulmate AI</string>
+    <string name="settings_about_desc">Персональная студия виртуальных собеседников. Все персонажи, фото и диалоги сохраняются локально на устройстве между запусками.</string>
+</resources>
