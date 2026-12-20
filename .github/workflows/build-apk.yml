@@ -8,6 +8,8 @@ on:
 jobs:
   build-debug-apk:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
 
     steps:
       - name: Checkout repository
@@ -54,9 +56,27 @@ jobs:
           chmod +x gradlew
           ./gradlew :app:assembleDebug --no-daemon
 
+      - name: Prepare release filename
+        id: apk
+        run: |
+          APK_PATH=$(find app/build/outputs/apk/debug -name '*.apk' -print -quit)
+          cp "$APK_PATH" "SoulmateAI-${GITHUB_SHA::7}.apk"
+          echo "path=SoulmateAI-${GITHUB_SHA::7}.apk" >> "$GITHUB_OUTPUT"
+
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
           name: SoulmateAI-debug-apk
-          path: app/build/outputs/apk/debug/*.apk
+          path: ${{ steps.apk.outputs.path }}
           if-no-files-found: error
+
+      - name: Publish GitHub release
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="v1.0.${GITHUB_RUN_NUMBER}"
+          gh release create "$TAG" "${{ steps.apk.outputs.path }}" \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "Soulmate AI $TAG" \
+            --notes "Debug APK built from commit ${GITHUB_SHA}"
